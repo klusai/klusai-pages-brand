@@ -73,8 +73,11 @@
   --services-600: oklch(70% 0.22 60);
   --services-700: oklch(58% 0.18 60);
 
+  /* Coral is punctuation only (Design Guide): the short dash above section
+     titles, highlight markers. Never a fill, never a button — that is what
+     --cta is for, and it is blue. */
   --coral-400: #FB923C;
-  --coral-500: #F97316;     /* CTA orange */
+  --coral-500: #F97316;
   --coral-600: #EA580C;
 
   /* Semantic (light) — accent defaults to Research; per-site override in default.html */
@@ -88,8 +91,12 @@
   --accent: var(--research-600);
   --accent-soft-bg: var(--research-100);
   --accent-soft-text: var(--research-700);
-  --cta: var(--coral-500);
-  --cta-hover: var(--coral-600);
+  /* Primary CTA is klusai blue, matching klusai.com (Positioning decision 15:
+     "the primary CTA is one colour", resolved blue). Was coral-500, which the
+     Design Guide's own token table forbids as a fill: coral is punctuation
+     only — the dash above section titles — never a button. */
+  --cta: var(--klusai-500);
+  --cta-hover: var(--klusai-600);
   --shadow: 0 1px 2px rgba(2, 6, 23, 0.04), 0 4px 12px rgba(2, 6, 23, 0.05);
   --header-bg: rgba(248, 250, 252, 0.8);
   --nav-link: var(--mist-800);
@@ -109,8 +116,8 @@
     --accent: var(--research-400);
     --accent-soft-bg: color-mix(in oklab, var(--research-500) 24%, transparent);
     --accent-soft-text: var(--research-400);
-    --cta: var(--coral-500);
-    --cta-hover: var(--coral-400);
+    --cta: var(--klusai-500);
+    --cta-hover: var(--klusai-400);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.3);
     --header-bg: rgba(2, 6, 23, 0.6);
     --nav-link: var(--mist-300);
